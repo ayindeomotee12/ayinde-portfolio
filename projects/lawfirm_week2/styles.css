@@ -1,0 +1,508 @@
+* {
+    box-sizing: border-box;
+}
+body{
+	background-color: #f7f5f0;
+	color: #222222;
+	font-family: arial, sans-serif;
+	margin: 0;
+}
+.nav{
+	background-color: #142d4e;
+	color: white;
+	padding: 20px;
+}
+.nav1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+.nav1 img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+.nav1 h3,
+.nav1 h4 {
+    margin: 5px;
+}
+.nav_text {
+    text-align: left;
+}
+
+.nav_text h3 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.nav_text h4 {
+    font-size: 13px;
+    font-weight: normal;
+    margin-top: 0;
+}
+.nav2{
+	text-align: center;
+}
+.nav a{
+	color: white;
+	text-decoration: none;
+	margin: 15px;
+}
+.hero {
+	background-image: 
+        linear-gradient(rgba(20, 45, 78, 0.55), rgba(20, 45, 78, 0.55)),
+        url("./img/banner.jpg");
+    background-size: cover;
+    background-position: 20% 40%;
+    background-repeat: no-repeat;
+    min-height: 600px;
+    padding: 100px 20px;
+    text-align: center;
+    color: white;
+
+}
+.hero1 h1 {
+    color: white;
+}
+.hero1 p {
+    font-size: 18px;
+}
+.lawyers_section{
+	padding: 40px 20px;
+}
+.lawyers_header {
+    color: #142d4e;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.lawyers_header h3 {
+    font-size: 28px;
+}
+.lawyers{
+	text-align: center;
+	padding: 40px 20px;
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+	gap: 30px;
+	flex-wrap: wrap;
+
+}
+.lawyer1 img{
+	width: 250px;
+	height: 280px;
+	object-fit: cover;
+	border-radius: 10px;
+}
+.lawyer2 img{
+	width: 250px;
+	height: 280px;
+	object-fit: cover;
+	border-radius: 10px;
+}
+.lawyer3 img{
+	width: 250px;
+	height: 280px;
+	object-fit: cover;
+	border-radius: 10px;
+}
+.about{
+	padding:50px 20px;
+	text-align: center;
+}
+.about_header{
+	margin-bottom: 30px;
+}
+.about_header h2{
+	color: #142d4e;
+	font-size: 30px;
+}
+.about_cor{
+	background-color: white;
+	padding: 25px;
+	margin: 15px;
+	border-radius: 10px;
+	border: 1px solid #dddddd;
+}
+.about_fam{
+	background-color: white;
+	padding: 25px;
+	margin: 15px;
+	border-radius: 10px;
+	border: 1px solid #dddddd;
+}
+.about_crim{
+	background-color: white;
+	padding: 25px;
+	margin: 15px;
+	border-radius: 10px;
+	border: 1px solid #dddddd;
+}
+.about_edu {
+	background-color: white;
+	padding: 25px;
+	margin: 15px;
+	border-radius: 10px;
+	border: 1px solid #dddddd;
+}
+.about_rea{
+	background-color: white;
+	padding: 25px;
+	margin: 15px;
+	border-radius: 10px;
+	border: 1px solid #dddddd;
+}
+.about_div {
+	background-color: white;
+	padding: 25px;
+	margin: 15px;
+	border-radius: 10px;
+	border: 1px solid #dddddd;
+}
+.about h3 {
+	color: #142d4e;	
+}
+.about p{
+	line-height: 1.6;
+}
+
+.footer {
+    background-color: #142d4e;
+    color: white;
+    padding: 40px 20px;
+}
+
+.contact_hero1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.info {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.info p {
+    color: #c6a66b;
+}
+
+.contact_form {
+    background-color: white;
+    color: #222222;
+    padding: 25px;
+    border-radius: 10px;
+}
+.contact_form label{
+	display: block;
+}
+.contact_form input,
+.contact_form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #cccccc;
+}
+
+.contact_form textarea {
+    height: 120px;
+}
+
+.footer_copy {
+    text-align: center;
+    margin-top: 30px;
+}
+.nav2 a {
+    padding: 10px;
+}
+.hero_button button {
+    background-color: #c6a66b;
+    color: #142d4e;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    margin: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.hero_button button:hover {
+    background-color: #142d4e;
+    color: white;
+}
+
+.nav2 a:hover {
+    color: #c6a66b;
+}
+.about_laws{
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 20px;
+}
+@media (max-width: 768px) {
+    .about_laws {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 480px) {
+    .about_laws {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 768px) {
+    .nav2 {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .nav2 a {
+        margin: 5px;
+    }
+}
+.about_page {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.about_section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    border: 1px solid #dddddd;
+}
+
+.about_section h2 {
+    color: #142d4e;
+}
+
+.about_section p,
+.about_section li {
+    line-height: 1.8;
+}
+.contact_page {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.contact_heading h1 {
+    color: #142d4e;
+}
+
+.contact_details {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.contact_details div {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #dddddd;
+    width: 250px;
+}
+
+.contact_details h3 {
+    color: #142d4e;
+}
+.contact_form_page {
+    background-color: white;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.contact_form_page h2 {
+    color: #142d4e;
+    text-align: center;
+}
+
+.contact_form_page label {
+    display: block;
+    margin-top: 15px;
+}
+
+.contact_form_page input,
+.contact_form_page textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.contact_form_page textarea {
+    height: 120px;
+}
+
+.contact_form_page button {
+    background-color: #142d4e;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+@media (max-width: 768px) {
+
+    .contact_page {
+        padding: 25px 15px;
+    }
+
+    .contact_details {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .contact_details div {
+        width: 100%;
+        max-width: 350px;
+        box-sizing: border-box;
+    }
+
+    .contact_form_page {
+        margin: 25px 15px;
+        padding: 20px;
+    }
+
+}
+@media (max-width: 768px) {
+
+    .about_page {
+        padding: 15px;
+        margin: 20px auto;
+    }
+
+    .about_section {
+        padding: 20px;
+        margin-bottom: 15px;
+    }
+
+    .about_section h2 {
+        font-size: 22px;
+    }
+
+    .about_section p,
+    .about_section li {
+        font-size: 15px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .lawyers {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about_header h2 {
+        font-size: 25px;
+    }
+
+    .hero {
+        min-height: 350px;
+        padding: 70px 15px;
+    }
+
+    .hero1 h1 {
+        font-size: 27px;
+    }
+
+    .hero1 p {
+        font-size: 16px;
+    }
+
+    .info {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .contact_form {
+        padding: 15px;
+    }
+
+}
+
+
+.footer_columns {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.footer_info,
+.footer_contact,
+.footer_form {
+    flex: 1;
+}
+
+.footer_columns h3 {
+    color: #c6a66b;
+    margin-bottom: 15px;
+}
+
+.footer_columns p {
+    line-height: 1.7;
+}
+
+.footer_form input,
+.footer_form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    border: none;
+    border-radius: 5px;
+}
+
+.footer_form textarea {
+    height: 100px;
+}
+
+.footer_form button {
+    background-color: #c6a66b;
+    color: #142d4e;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+
+    .footer_columns {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .footer_info,
+    .footer_contact,
+    .footer_form {
+        width: 100%;
+    }
+
+    .footer_copy {
+        font-size: 14px;
+    }
+
+}
+
+
+
+
+
+
+
+
